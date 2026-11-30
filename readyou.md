@@ -1,0 +1,2 @@
+# MyHTML
+This is my first HTML and repository on github, hopefully people will read this and understand that i will progress and be better at coding in HTML. like in the document, i was a youtuber, but that one flopped because i lost interest on being a youtuber. so now, after coding on Scratch for 4 years, i'll keep making projects there, but i'll start coding on HTML, JavaScript, and CSS. thanks for reading this! this has more info than the document, and has a Text Box!
